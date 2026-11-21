@@ -1,8 +1,8 @@
 {
-  "version": 2611227,
   "apk": "cardeck-latest.apk",
+  "version": 2611228,
   "size": 986063,
-  "sha256": "383cde2959387158aeb7bf43e7a25add75388641837c0214fa8959d44d153e0f",
-  "note": "QS 车载中心 v2611227",
-  "date": "2026-11-21 04:08:59"
+  "note": "QS 车载中心 v2611228 原生朗读桥",
+  "sha256": "aff9d1f60458c6e36ffc7cb1f56c12f618414d494f6ae1c03316a40d1ae55ce1",
+  "date": "2026-11-21 19:29:36"
 }
