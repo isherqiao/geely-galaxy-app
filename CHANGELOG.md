@@ -3,10 +3,11 @@
 QS 车载中心（`cn.qsis.cardeck`）· 吉利星舰 7EV 横屏网页容器
 版本号规则：`YYMMDD` + 当日序号，与 `app/AndroidManifest.xml` 的 versionCode/versionName 一致。
 
-## v26112911（2026-11-29）
+## v26112912（2026-11-29）
 
-- 维护页/首页快捷卡里的网站链接只去掉 `:88` 端口，域名和路径原样保留：`https://news1.qsis.cn/`、`https://g.qsis.cn/car/`。
-- 维护页读取已保存的旧快捷卡时自动剥掉 `:88`，旧数据不用手工改。
+- 全球新闻入口改为 `https://news.qsis.cn/`（HTTPS，域名不带 1）。
+- 游戏 ROM 保持 `https://g.qsis.cn/car/`。
+- 首页快捷卡与维护页都不再出现 `:88`；旧数据自动剥端口、新闻旧域名自动归一。
 
 ---
 
